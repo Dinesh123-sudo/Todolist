@@ -1,0 +1,40 @@
+.home{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.create_form input{
+
+    width: 300px;
+    padding: 10px;
+    border-bottom: 2px solid;
+    outline: none;
+}
+
+.create_form button{
+    padding: 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    margin-left: 5px;
+}
+.checkbox{
+    display: flex;
+    align-items: center;
+}
+.task{
+    display: flex;
+    align-items: center;
+    width: 345px;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+    height: 35px;
+    margin-top: 3px;
+    padding: 10px;
+    border-radius: 5px;
+}
+.line{
+    text-decoration: line-through;
+}
